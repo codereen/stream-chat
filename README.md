@@ -2,6 +2,8 @@
 
 A compact streaming chat playground built to show the full path from a browser prompt to an incrementally rendered response. The project uses FastAPI, Server-Sent Events, and a React + TypeScript interface.
 
+**Live demo:** [streamline-chat-demo.onrender.com](https://streamline-chat-demo.onrender.com)
+
 > **Default mode is a demo mock, not an AI model.** It replies with `Local demo reply: <your message>` one word at a time. This is free and demonstrates the chat UI, streaming, and cancellation flow. To get answers from an AI model, configure an OpenAI-compatible API key; API usage may cost money.
 
 ## Architecture
@@ -96,7 +98,7 @@ Then open `http://localhost:8000`. This Docker command also runs in free mock mo
 
 ## Deploy a live demo
 
-The included `render.yaml` configures a free Render web service using the Dockerfile. Push the project to GitHub, sign in to [Render](https://render.com), choose **New → Blueprint**, connect the repository, and apply the `streamline-chat-demo` service. Render will build and deploy the app, then provide its public `onrender.com` URL. The demo stays in local mock mode, so it does not need an LLM key or incur model API charges. Free Render services sleep after 15 minutes without traffic and may take about a minute to wake.
+The included `render.yaml` configures the [live Render demo](https://streamline-chat-demo.onrender.com) as a web service using the Dockerfile. It runs in local mock mode, so it does not need an LLM key or incur model API charges. Free Render services sleep after 15 minutes without traffic and may take about a minute to wake.
 
 ## Project map
 
