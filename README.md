@@ -94,6 +94,10 @@ docker run --rm -p 8000:8000 -e CHAT_API_KEY=dev-chat-key streamline-chat
 
 Then open `http://localhost:8000`. This Docker command also runs in free mock mode. To use a real model, pass `-e LLM_API_KEY=...` to `docker run` (and configure billing with your model provider if required). The GitHub Actions workflow runs the pytest suite and builds the frontend on pushes and pull requests.
 
+## Deploy a live demo
+
+The included `render.yaml` configures a free Render web service using the Dockerfile. Push the project to GitHub, sign in to [Render](https://render.com), choose **New → Blueprint**, connect the repository, and apply the `streamline-chat-demo` service. Render will build and deploy the app, then provide its public `onrender.com` URL. The demo stays in local mock mode, so it does not need an LLM key or incur model API charges. Free Render services sleep after 15 minutes without traffic and may take about a minute to wake.
+
 ## Project map
 
 - `app/main.py` — FastAPI routes, authentication, SSE lifecycle, request logs, and production static UI mount.

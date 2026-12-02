@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: streamline-chat-demo
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CHAT_API_KEY
+        value: dev-chat-key
